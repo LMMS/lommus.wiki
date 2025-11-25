@@ -1,4 +1,5 @@
 Welcome to the LoMMuS wiki.
 
+* [[Features]] (also includes the slash command list)
 * [[Setup]]
 * [[Deployment]]
