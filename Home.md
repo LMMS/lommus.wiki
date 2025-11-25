@@ -1,3 +1,4 @@
 Welcome to the LoMMuS wiki.
 
-[text](url)
+* [Setup](../Setup)
+* [Deployment](../Deployment)
