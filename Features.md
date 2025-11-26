@@ -1,19 +1,17 @@
-# Features
-
 - A Starboard we call "Lomboard"
   - By default, it will try to log a message containing 10 or more stars to the `#lomboard` channel
 - Fetch GitHub issue and PR tickets
   - Type `org-name/repo-name#xxx` or `#xxx` to use it. The specifier must have at least 3 numbers to be detected by the bot. Left pad the ticket number with zeroes if you're referencing an issue/ticket that's less than 100 (e.g. `#090`, `#005`)
   - The list of allowed organizations and the default org to fetch can be set in `config.json`, read [`config.json.example`](/LMMS/lommus/blob/main/config.json.example) to see how it's done
 
-## Chat commands
+# Chat commands
 
 These are legacy chat commands that will be migrated to slash commands.
 
 - `!nightly`
   - Explain nightly builds and send the link to the LMMS Downloads page
 
-## Slash commands
+# Slash commands
 
 - `/restart`
   - Restarts the bot
