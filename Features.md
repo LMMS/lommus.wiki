@@ -13,6 +13,15 @@ These are legacy chat commands that will be migrated to slash commands.
 
 # Slash commands
 
+- `/bot`
+  - Get information about the bot
+  - Perm: all
+- `/channels`
+  - Get a list of the server's channels
+  - Perm: all
+- `/dump`
+  - Dumps info about the bot
+  - Perm: `KickMembers`
 - `/restart`
   - Restarts the bot
   - Perm: `BanMembers`
@@ -36,9 +45,6 @@ These are legacy chat commands that will be migrated to slash commands.
 - `/editrule`
   - Edit rules
   - Perm: `BanMembers`
-- `/channels`
-  - Get a list of the server's channels
-  - Perm: all
 - `/toggle`
   - Toggles a feature
   - Perm: `Administrator`
@@ -48,9 +54,9 @@ These are legacy chat commands that will be migrated to slash commands.
 - `/server`
   - Get information about the server
   - Perm: all
-- `/bot`
-  - Get information about the bot
-  - Perm: all
 - `/topic`
   - Briefly display the channel's topic/description
+  - Perm: all
+- `/ping`
+  - Get the measured latency between host-API-client
   - Perm: all
