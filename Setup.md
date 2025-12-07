@@ -15,6 +15,14 @@ For those familiar with the Discord bot creation workflow.
 
 # Step-by-step
 
+## Creating the bot
+
+You need to create a Discord Application first in Discord's Developer Dashboard.
+
+1. Head to https://discord.com/developers/applications
+2. Click on "New Application"
+3. Once created, head to the Application's settings (if not already)
+
 ## Setting up auth
 
 ### Discord bot settings
