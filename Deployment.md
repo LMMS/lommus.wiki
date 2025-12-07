@@ -1,5 +1,3 @@
-# Running the bot
-
 While it is possible to just run `lommus.js` directly using your favourite runner, we've provided some scripts that should help you run the bot.
 
 LoMMuS is designed to be ran from PM2. The `run daemon-*` scripts do exactly that.
