@@ -6,10 +6,14 @@
 
 # Chat commands
 
-These are legacy chat commands that will be migrated to slash commands.
+LoMMuS recognizes some "chat commands" (commands that aren't invoked via registered Slash Commands).
 
-- `!nightly`
-  - Explain nightly builds and send the link to the LMMS Downloads page
+## Annoyance module
+
+- substring `amogus` in message
+  - Reacts with the "lomsus" command
+- substring `ඞ` or substring `ඩ` in message
+  - Responds with an Among Us ejection prompt
 
 # Slash commands
 
