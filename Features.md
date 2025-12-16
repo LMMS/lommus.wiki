@@ -60,3 +60,6 @@ These are legacy chat commands that will be migrated to slash commands.
 - `/ping`
   - Get the measured latency between host-API-client
   - Perm: all
+- `/nightly`
+  - Get information about LMMS's nightly builds
+  - Perm: all
